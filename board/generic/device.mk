@@ -27,9 +27,15 @@ PRODUCT_COPY_FILES := \
     device/generic/goldfish/camera/media_profiles.xml:system/etc/media_profiles.xml \
     device/generic/goldfish/camera/media_codecs.xml:system/etc/media_codecs.xml \
     hardware/libhardware_legacy/audio/audio_policy.conf:system/etc/audio_policy.conf \
-    vendor/zntsproj/fonts/Raleway-Regular.ttf:system/fonts/Raleway-Regular.ttf \
+    vendor/zntsproj/fonts/CodecPro-Bold.ttf:system/fonts/CodecPro-Bold.ttf \
+    vendor/zntsproj/fonts/CodecPro-Italic.ttf:system/fonts/CodecPro-Italic.ttf \
+    vendor/zntsproj/fonts/CodecPro-Light.ttf:system/fonts/CodecPro-Light.ttf \
+    vendor/zntsproj/fonts/CodecPro-Regular.ttf:system/fonts/CodecPro-Regular.ttf \
+    vendor/zntsproj/fonts/Inter-Italic.ttf:system/fonts/Inter-Italic.ttf \
+    vendor/zntsproj/fonts/Montserrat-SemiBold.ttf:system/fonts/Montserrat-SemiBold.ttf \
     vendor/zntsproj/fonts/Poppins-Medium.ttf:system/fonts/Poppins-Medium.ttf \
-    vendor/zntsproj/fonts/CodecPro-Italic.ttf:system/fonts/CodecPro-Italic.ttf
+    vendor/zntsproj/fonts/Raleway-Regular.ttf:system/fonts/Raleway-Regular.ttf \
+    vendor/zntsproj/fonts/ZenithEmoji.ttf:system/fonts/ZenithEmoji.ttf
 
 
 PRODUCT_PACKAGES := \
